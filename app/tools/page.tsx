@@ -1,0 +1,1 @@
+import Header from '../../components/Header'; import Footer from '../../components/Footer'; export default function Tools(){return (<main><Header/><div className='max-w-4xl mx-auto p-6'><h1>Free Tools</h1><p>BMI, Calorie, Water, Protein calculators (client-side JS)</p></div><Footer/></main>)}

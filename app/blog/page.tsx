@@ -1,0 +1,1 @@
+import Header from '../../components/Header'; import Footer from '../../components/Footer'; export default function Blog(){return (<main><Header/><div className='max-w-6xl mx-auto p-6'><h1>Blog</h1></div><Footer/></main>)}
